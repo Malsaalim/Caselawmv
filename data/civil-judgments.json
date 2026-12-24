@@ -1,5 +1,17 @@
 [
  {
+  "id": "civil-3964-CVC-2026",
+  "caseNo": "3964-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "އަޙްމަދު މާހީ، އާސްމާންވިލާ / ޅ. ނައިފަރު",
+  "subject": "ރަހުނު ނުހިމެނޭ ބޭންކިންގ މުޢާމަލާތްތަކާގުޅޭ މައްސަލަ",
+  "date": "2026-12-23",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/3964-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
   "id": "civil-5060-CVC-2025",
   "caseNo": "5060-CVC-2025",
   "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
@@ -60,6 +72,18 @@
   "eligible": false
  },
  {
+  "id": "civil-4773-CVC-2026",
+  "caseNo": "4773-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "މޫސާ ނަޖްމީ، އަސްރަފީގެ / ސ. ހުޅުދޫ",
+  "subject": "ރަހުނު ނުހިމެނޭ ފައިސާގެ ތަންފީޛީ މައްސަލަ",
+  "date": "2026-12-22",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/4773-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
   "id": "civil-4743-CVC-2026",
   "caseNo": "4743-CVC-2026",
   "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
@@ -84,6 +108,18 @@
   "eligible": true
  },
  {
+  "id": "civil-4532-CVC-2026",
+  "caseNo": "4532-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "ނަޖާބަތު ލަޠީފް، ލަވް ނެސްޓް / ގދ. ތިނަދޫ",
+  "subject": "ރަހުނު ނުހިމެނޭ ފައިސާގެ ތަންފީޛީ މައްސަލަ",
+  "date": "2026-12-22",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/4532-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
   "id": "civil-4072-CVC-2026",
   "caseNo": "4072-CVC-2026",
   "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
@@ -94,6 +130,18 @@
   "court": "ސިވިލް ކޯޓު",
   "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/4072-CVC-2026.pdf",
   "eligible": false
+ },
+ {
+  "id": "civil-4007-CVC-2026",
+  "caseNo": "4007-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "އަޙްމަދު ލަބީބް، ޕޭންޓްލޭންޑް / ބ. އޭދަފުށި",
+  "defendant": "މުޙައްމަދު ޒަޔާން ރަޝީދު، ހަނދުވަރުދޭގެ / ހއ. ހޯރަފުށި",
+  "subject": "ފައިސާ ހޯދުމަށް އެދި ހުށަހަޅާ މައްސަލަ",
+  "date": "2026-12-22",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/4007-CVC-2026.pdf",
+  "eligible": true
  },
  {
   "id": "civil-3969-CVC-2026",
@@ -274,6 +322,18 @@
   "court": "ސިވިލް ކޯޓު",
   "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/731-CVC-2026.pdf",
   "eligible": true
+ },
+ {
+  "id": "civil-605-CVCHD-2025",
+  "caseNo": "605-CVCHD-2025",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "އާމިނަތު ނާއިފާ، ސޫރަޖް / ރ. އަލިފުށި",
+  "defendant": "ޙުސައިން ފިރާޤް، އާވެހި / ރ. ދުވާފަރު",
+  "subject": "ރަހުނު ނުހިމެނޭ ފައިސާގެ ޙުކުމް ތަންފީޛުކުރުން",
+  "date": "2026-12-21",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/605-CVCHD-2025.pdf",
+  "eligible": false
  },
  {
   "id": "civil-4545-CVC-2026",
@@ -852,6 +912,18 @@
   "eligible": false
  },
  {
+  "id": "civil-4183-CVC-2025",
+  "caseNo": "4183-CVC-2025",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ޖަމީލް ޢަލީ، ކިރިޔާ / ލ. ފޮނަދޫ",
+  "defendant": "މޯލްޑިވްސް ޑިމޮކްރެޓިކް ޕާޓީ",
+  "subject": "އިޚްތިލާފް އޮންނަ ބާވަތުގެ ދަޢުވާ",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/4183-CVC-2025.pdf",
+  "eligible": true
+ },
+ {
   "id": "civil-3946-CVC-2024",
   "caseNo": "3946-CVC-2024",
   "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
@@ -873,6 +945,30 @@
   "date": "2026-12-17",
   "court": "ސިވިލް ކޯޓު",
   "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/3911-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
+  "id": "civil-3747-CVC-2026",
+  "caseNo": "3747-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "މުޙައްމަދު ނިޝާރު، ގ. މިތުރު / މާލެ",
+  "defendant": "ޢަލީ ފައުޒާން، ރިހިވިލު / ރ. ދުވާފަރު",
+  "subject": "ބިމާއި އިމާރާތް ކުއްޔަށްދިނުމާބެހޭ މައްސަލަ",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/3747-CVC-2026.pdf",
+  "eligible": true
+ },
+ {
+  "id": "civil-3708-CVC-2026",
+  "caseNo": "3708-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "މޯލްޑިވްސް އިސްލާމިކް ބޭންކް ޕލކ",
+  "defendant": "ޙަސަން ޙުސައިން، ހަސަންޢާބާދު / ހދ. ހިރިމަރަދޫ",
+  "subject": "ރަހުނު ނުހިމެނޭ ބޭންކިންގ މުޢާމަލާތްތަކާގުޅޭ މައްސަލަ",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/3708-CVC-2026.pdf",
   "eligible": false
  },
  {
@@ -900,6 +996,30 @@
   "eligible": false
  },
  {
+  "id": "civil-3614-CVC-2026",
+  "caseNo": "3614-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "ޢަބްދުﷲ ޒުރައިރު، ހުޅުމާލެ ފްލެޓް ސީ-3-2-ސީ / މާލެ",
+  "subject": "ރަހުނު ނުހިމެނޭ ބޭންކިންގ މުޢާމަލާތުގެ މައްސަލަ",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/3614-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
+  "id": "civil-3550-CVC-2026",
+  "caseNo": "3550-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "އިޝްރަތު މުޙައްމަދު، މޭބިސްކަދުރުގެ / ސ. ހިތަދޫ",
+  "subject": "ރަހުނު ނުހިމެނޭ ބޭންކިންގ މުޢާމަލާތްތަކާގުޅޭ މައްސަލަ",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/3550-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
   "id": "civil-3518-CVC-2026",
   "caseNo": "3518-CVC-2026",
   "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
@@ -910,6 +1030,18 @@
   "court": "ސިވިލް ކޯޓު",
   "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/3518-CVC-2026.pdf",
   "eligible": true
+ },
+ {
+  "id": "civil-3446-CVC-2026",
+  "caseNo": "3446-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "މުޙައްމަދު މިޞްބާޙް، ޓޫ ފްރެންޑްސް / ރ. އިނގުރައިދޫ",
+  "subject": "ރަހުނު ނުހިމެނޭ ބޭންކިންގ މުޢާމަލާތުގެ މައްސަލަ",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/3446-CVC-2026.pdf",
+  "eligible": false
  },
  {
   "id": "civil-3399-CVC-2026",
@@ -936,6 +1068,42 @@
   "eligible": false
  },
  {
+  "id": "civil-3396-CVC-2026",
+  "caseNo": "3396-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "ޙުސައިން އަޙްމަދު، ޖޭޑް / ތ. ތިމަރަފުށި",
+  "subject": "ރަހުނު ނުހިމެނޭ ބޭންކިންގ މުޢާމަލާތުގެ މައްސަލަ",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/3396-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
+  "id": "civil-3324-CVC-2026",
+  "caseNo": "3324-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "ޙުސައިން ޖިނާދު، ކްރިކެޓްގެ / ސ. ހިތަދޫ",
+  "subject": "ރަހުނު ނުހިމެނޭ ބޭންކިންގ މުޢާމަލާތްތަކާގުޅޭ މައްސަލަ",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/3324-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
+  "id": "civil-3235-CVC-2026",
+  "caseNo": "3235-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބްރަދާސް މޮޓޯ ކޮމްޕެނީ ޕްރައިވެޓް ލިމިޓެޑް",
+  "defendant": "އިބްރާހީމް ޒާހިދު، އާގަރާ / ގއ. ވިލިނގިލި، ރިޒްހާ ރަޒީން، މިދިލިމާގެ / ސ. ހިތަދޫ",
+  "subject": "ފައިނޭންސް ލީސިންގ ގެ މައްސަލަ",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/3235-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
   "id": "civil-3191-CVC-2026",
   "caseNo": "3191-CVC-2026",
   "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
@@ -948,6 +1116,90 @@
   "eligible": false
  },
  {
+  "id": "civil-3157-CVC-2026",
+  "caseNo": "3157-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ރިސާމް އަޙްމަދު، ހިޔަލީގެ / ފ. ނިލަންދޫ",
+  "defendant": "އަޙްމަދު ވިސާމް، ނޫރާނީވިލާ / ލ. އިސްދޫ",
+  "subject": "ފައިސާހޯދުން",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/3157-CVC-2026.pdf",
+  "eligible": true
+ },
+ {
+  "id": "civil-3141-CVC-2026",
+  "caseNo": "3141-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "މުޙައްމަދު ސިޔާމް، ތުނޑި. ފިތުރޯނުމާ / ލ. ގަން",
+  "subject": "ރަހުނު ނުހިމެނޭ ބޭންކިންގ މުޢާމަލާތްތަކާގުޅޭ މައްސަލަ",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/3141-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
+  "id": "civil-3095-CVC-2026",
+  "caseNo": "3095-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ކޮމާޝަލް ބޭންކް އޮފް މޯލްޑިވްސް ޕްރައިވެޓް ލިމިޓެޑް",
+  "defendant": "ނާފިޛް ޢަފީފް، އޮއިސިސްވިއު / ގއ. މާމެންދޫ، މުޙައްމަދު ލުހާމް ނާފިޛް، ވައިލެޓްވިލާ / ގދ. ތިނަދޫ",
+  "subject": "ރަހުނު ނުހިމެނޭ ބޭންކިންގ މުޢާމަލާތް",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/3095-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
+  "id": "civil-3045-CVC-2026",
+  "caseNo": "3045-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ޕޭ ލޯޑް މޯލްޑިވްސް ޕްރައިވެޓް ލިމިޓެޑް",
+  "defendant": "ސީޕްރިއާ މެރިން ފުޑްސް ޕްރައިވެޓް ލިމިޓެޑް",
+  "subject": "މަސައްކަތާއި މުދަލާއި ޚިދުމަތުގެ އަގު ހޯދުން",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/3045-CVC-2026.pdf",
+  "eligible": true
+ },
+ {
+  "id": "civil-3019-CVC-2026",
+  "caseNo": "3019-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "މުޙައްމަދު އީވާން ޢަބްދުﷲ ރަޝީދު، ވިންޓަރހައުސް / ގދ. ނަޑެއްލާ",
+  "subject": "ރަހުނު ނުހިމެނޭ ބޭންކިންގ މުޢާމަލާތްތަކާގުޅޭ މައްސަލަ",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/3019-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
+  "id": "civil-2961-CVC-2026",
+  "caseNo": "2961-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "ޙައްވާ ނަދާ ނަޞީރު، ދަފްތަރު ނަންބަރު 1439 / މާލެ",
+  "subject": "ރަހުނު ނުހިމެނޭ ފައިސާގެ ތަންފީޛީ މައްސަލަ",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/2961-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
+  "id": "civil-2912-CVC-2026",
+  "caseNo": "2912-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "ޢަލީ ނާޙިދު، ތަނޑިރަތްމާގެ / ދ. މާއެނބޫދޫ",
+  "subject": "ރަހުނު ނުހިމެނޭ ބޭންކިންގ މުޢާމަލާތްތަކާގުޅޭ މައްސަލަ",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/2912-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
   "id": "civil-2853-CVC-2026",
   "caseNo": "2853-CVC-2026",
   "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
@@ -957,6 +1209,30 @@
   "date": "2026-12-17",
   "court": "ސިވިލް ކޯޓު",
   "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/2853-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
+  "id": "civil-2840-CVC-2026",
+  "caseNo": "2840-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "އަޙްމަދު އާދަމް، އޭޝިޔާ / ގއ. ގެމަނަފުށި",
+  "subject": "ރަހުނު ނުހިމެނޭ ބޭންކިންގ މުޢާމަލާތުގެ މައްސަލަ",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/2840-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
+  "id": "civil-2613-CVC-2026",
+  "caseNo": "2613-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "އިބްރާހީމް ސަމީރު، އަބުލަގީގެ / ލ. ގަން",
+  "subject": "ރަހުނު ނުހިމެނޭ ބޭންކިންގ މުޢާމަލާތްތަކާގުޅޭ މައްސަލަ",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/2613-CVC-2026.pdf",
   "eligible": false
  },
  {
@@ -993,6 +1269,18 @@
   "date": "2026-12-17",
   "court": "ސިވިލް ކޯޓު",
   "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/1449-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
+  "id": "civil-1193-CVC-2026",
+  "caseNo": "1193-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "އަޙްމަދު ލަޠީފް، ގ. ކުބުރުދޫ / މާލެ",
+  "subject": "ރަހުނު ނުހިމެނޭ ބޭންކިންގ މުޢާމަލާތްތަކާގުޅޭ މައްސަލަ",
+  "date": "2026-12-17",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/1193-CVC-2026.pdf",
   "eligible": false
  },
  {
@@ -1270,6 +1558,18 @@
   "court": "ސިވިލް ކޯޓު",
   "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/450-CVCHD-2026.pdf",
   "eligible": true
+ },
+ {
+  "id": "civil-449-CVC-2026",
+  "caseNo": "449-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "ޢަބްދުﷲ ނާފިޒް، ޕެރިމްރޯސް / ހދ. ވައިކަރަދޫ",
+  "subject": "ރަހުނު ނުހިމެނޭ ބޭންކިންގ މުޢާމަލާތްތަކާގުޅޭ މައްސަލަ",
+  "date": "2026-12-15",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/449-CVC-2026.pdf",
+  "eligible": false
  },
  {
   "id": "civil-445-Cv-C-2022",
@@ -1680,6 +1980,18 @@
   "eligible": false
  },
  {
+  "id": "civil-2989-CVC-2026",
+  "caseNo": "2989-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "މުޙައްމަދު މިޙުޖަހު، މިނާ ޕެލެސް / ސ. ހިތަދޫ",
+  "subject": "ރަހުނު ނުހިމެނޭ ފައިސާގެ ޙުކުމް ތަންފީޛުކުރުން",
+  "date": "2026-12-15",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/2989-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
   "id": "civil-2799-CVC-2026",
   "caseNo": "2799-CVC-2026",
   "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
@@ -1689,6 +2001,18 @@
   "date": "2026-12-15",
   "court": "ސިވިލް ކޯޓު",
   "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/2799-CVC-2026.pdf",
+  "eligible": false
+ },
+ {
+  "id": "civil-2011-CVC-2026",
+  "caseNo": "2011-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "ބޭންކް އޮފް މޯލްޑިވްސް ޕލކ",
+  "defendant": "އިބްރާހީމް ޢަޒުމީން، މ. މިލެޓް / މާލެ",
+  "subject": "ރަހުނު ނުހިމެނޭ ފައިސާގެ ޙުކުމް ތަންފީޛުކުރުން",
+  "date": "2026-12-15",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/2011-CVC-2026.pdf",
   "eligible": false
  },
  {
@@ -2301,6 +2625,18 @@
   "date": "2026-12-13",
   "court": "ސިވިލް ކޯޓު",
   "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/2769-CVC-2026.pdf",
+  "eligible": true
+ },
+ {
+  "id": "civil-2738-CVC-2026",
+  "caseNo": "2738-CVC-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "އެލިއާ އިންވެސްޓްމަންޓްސް ޕްރައިވެޓް ލިމިޓެޑް",
+  "defendant": "ވިއު ކޮންސްޓްރަކްޝަން ޕްރައިވެޓް ލިމިޓެޑް، ޝިފާ އިބްރާހީމް، ރެސްޓްހައުސް / ޅ. ހިންނަވަރު، ދުލާލް ޙުސައިން، ހ. ނަލަމަސް ހާ / މާލެ",
+  "subject": "އެއްބަސްވުމާއި ޚިލާފުވުމުގެ މައްސަލަ",
+  "date": "2026-12-13",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/2738-CVC-2026.pdf",
   "eligible": true
  },
  {
@@ -3898,6 +4234,18 @@
   "court": "ސިވިލް ކޯޓު",
   "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/4216-CVC-2025.pdf",
   "eligible": true
+ },
+ {
+  "id": "civil-410-CVCHD-2026",
+  "caseNo": "410-CVCHD-2026",
+  "kind": "ޤަޟިއްޔާ ނިމުނުގޮތް",
+  "plaintiff": "މޯލްޑިވްސް އިސްލާމިކް ބޭންކް ޕލކ",
+  "defendant": "ޢަލީ ޝަރީފް، ހަވީރީނާޒް / ބ. ތުޅާދޫ، މުޙައްމަދު ޟިޔާއު، ހަވީރީނާޒް / ބ. ތުޅާދޫ",
+  "subject": "ރަހުނު ހިމެނޭ ފައިސާގެ ޙުކުމް ތަންފީޛުކުރުން",
+  "date": "2026-11-30",
+  "court": "ސިވިލް ކޯޓު",
+  "pdf": "https://civilcourt.gov.mv/gaziyya_nimunugoi_2026/410-CVCHD-2026.pdf",
+  "eligible": false
  },
  {
   "id": "civil-396-CVCHD-2026",
